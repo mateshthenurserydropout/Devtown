@@ -1,0 +1,6 @@
+Commands Executed
+mkdir
+cd
+touch
+clear
+nano

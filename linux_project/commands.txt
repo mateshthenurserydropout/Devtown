@@ -1,0 +1,8 @@
+These are my favorite commands:
+ncdu: Used for checking disk space
+sudo: allows a regular user to run commands with root (administrator) privileges
+cd: used to change directories in the filesystem
+mkdir: used to create directory
+cp: used to copy contents
+mv: used to move contents
+ 
